@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css?family=Baloo&display=swap" rel="stylesheet" />
+  <title>Zine 'n Grab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <title>Zine 'n Grab</title>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <a href="Index.html" target="_blank">
+      <img src="images/Logo.png" alt="Zine ‘n Grab Logo" />
+      </a>
+    </div>
+    <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    <nav class="nav-links">
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Cookies.html">Cookies</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+    <div class="cart-icon">
+      <img src="images/Cookie Jar.png" alt="Cookie Jar" onclick="addToJar()"/>
+    </div>
+  </header>
+
+
+    <section class="owners-section">
+        <h1>Meet the Owners</h1>
+        <h2>Gwen De La Cruz & Neil Andrei Ancajas</h2>
+        <div class="owner-content">
+          <div class="owner-text">
+            <p>We're Gwen and Neil, the founders of Zine ‘n Grab, a home-based bakery born out of our shared love for baking and creativity. Gwen is a 3rd-year IT student, while Neil works in aviation, two completely different worlds that brought us together in the kitchen. What started as a fun hobby quickly turned into something much more. Our passion for baking cookies led us to turn that passion into a business that would allow us to share our creations with the world.</p>
+            <p>In 2024, we took the leap and opened our home-based bakery, crafting cookies that reflect our love for quality ingredients and the simple pleasure of baking. Our goal is to create more than just cookies—we want to create an experience.</p>
+          </div>
+          <div class="owner-photo">
+            <img src="images/Owners.jpg" alt="Gwen and Neil">
+          </div>
+        </div>
+      </section>
+    
+      <section class="story-section">
+        <h1>Our Story</h1>
+        <p>What motivated us to start? Simply put, we wanted to make people smile. Cookies have a way of bringing people together, and we wanted to share that experience with others. Our business is driven by the idea of satisfaction—not just in the flavors, but in knowing that every batch is made with love, care, and dedication.</p>
+        <p>Whether you're looking for a sweet treat to brighten your day or a special gift for someone, we're here to help. Our cookies are made with the finest ingredients, and each batch is baked fresh to order. We believe that great cookies can create lasting memories, and that's exactly what we aim to deliver.</p>
+      </section>
+    
+      <footer>
+        <div class="footer-logo">
+          <img src="images/Logo.png" alt="Zine ‘n Grab Logo" />
+        </div>
+        <div class="socials">
+          <a href="https://www.facebook.com/ZeliciouslyGood" target="_blank">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/zinengrab/" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com/@zinengrab?lang=en" target="_blank">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+        <p>© 2025 Zine ‘n Grab</p>
+      </footer>
+      <script>
+  
+        function addToJar() {
+          const modal = document.getElementById('cookieJarModal');
+          const message = document.getElementById('cookieMessage');
+          message.textContent = "Please note: Our website is currently under construction. We are still working on some features. You can place your orders through our Facebook page.";
+          modal.style.display = "block";
+        }
+      
+      
+        function closeModal() {
+          const modal = document.getElementById('cookieJarModal');
+          modal.style.display = "none";
+        }
+      
+      
+        window.onclick = function(event) {
+          const modal = document.getElementById('cookieJarModal');
+          if (event.target == modal) {
+            modal.style.display = "none";
+          }
+        }
+      </script>
+      <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function () {
+          document.querySelector('.nav-links').classList.toggle('active');
+        });
+      </script>
+</body>
+</html>
